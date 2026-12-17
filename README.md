@@ -136,4 +136,4 @@ HTML در دسترس‌اند.
 
 ## License
 
-[MIT](LICENSE)
+[GNU General Public License v2.0](LICENSE)
